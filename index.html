@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Battle Royale of Shame</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="bg">
+    <div class="sky"></div>
+    <div class="smoke"></div>
+    <div class="ash"></div>
+  </div>
+
+  <header class="topbar">
+    <h1>Battle Royale of Shame</h1>
+    <div class="controls">
+      <button id="startBtn" class="btn">Start</button>
+      <button id="speedBtn" class="btn" data-speed="normal">Speed: Normal</button>
+      <button id="resetBtn" class="btn hidden">Reset</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="arena" class="arena"></section>
+
+    <aside class="panel">
+      <h2>Kill Log</h2>
+      <div id="log" class="log"></div>
+      <h2>Standings</h2>
+      <div id="standings" class="standings"></div>
+    </aside>
+  </main>
+
+  <!-- final leaderboard modal -->
+  <div id="leaderboard" class="leaderboard hidden" aria-hidden="true">
+    <div class="board">
+      <h2>Final Standings</h2>
+      <ol id="rankList" class="rank-list"></ol>
+    </div>
+  </div>
+
+  <!-- winner crown (inline SVG) -->
+  <div id="crown" class="crown hidden" aria-hidden="true">
+    <svg viewBox="0 0 64 32" width="64" height="32">
+      <path d="M3 28 L61 28 L57 14 L45 22 L32 8 L19 22 L7 14 Z"
+            fill="#ffd447" stroke="#382a00" stroke-width="2"/>
+      <circle cx="32" cy="8" r="3" fill="#ff6464"/>
+      <circle cx="19" cy="22" r="2" fill="#ff9f43"/>
+      <circle cx="45" cy="22" r="2" fill="#ff9f43"/>
+    </svg>
+  </div>
+
+  <!-- white flash -->
+  <div id="flash" class="flash hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
